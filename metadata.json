@@ -1,0 +1,7 @@
+{
+  "name": "HenHouse - Happy Egg Logger",
+  "description": "A fun, interactive application to track your hen's egg-laying productivity with real-time sync, delightful animations, and detailed statistics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
